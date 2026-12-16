@@ -14,15 +14,36 @@ padding:0;
 box-sizing:border-box;
 }
 
+html{
+scroll-behavior:smooth;
+}
+
 body{
 font-family:Arial, sans-serif;
-background:#f8fafc;
-color:#1e293b;
+background:#F8FAFC;
+color:#1E293B;
 line-height:1.7;
 }
 
+nav{
+background:#ffffff;
+padding:16px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:100;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+font-weight:600;
+color:#0F172A;
+}
+
 header{
-background:linear-gradient(135deg,#1e3a8a,#2563eb);
+background:linear-gradient(135deg,#0F172A,#2563EB);
 color:white;
 padding:90px 20px;
 text-align:center;
@@ -34,28 +55,28 @@ margin:auto;
 padding:50px 20px;
 }
 
+section{
+margin-bottom:50px;
+}
+
 h1{
 font-size:3rem;
-margin-bottom:15px;
+margin-bottom:10px;
 }
 
 h2{
-color:#1e3a8a;
+color:#1E3A8A;
 margin-bottom:20px;
 font-size:2rem;
 }
 
 h3{
-color:#2563eb;
+color:#2563EB;
 margin-bottom:10px;
 }
 
-section{
-margin-bottom:50px;
-}
-
 .hero-subtitle{
-max-width:800px;
+max-width:850px;
 margin:15px auto;
 font-size:1.1rem;
 }
@@ -65,7 +86,7 @@ display:inline-block;
 margin:10px;
 padding:12px 24px;
 background:white;
-color:#2563eb;
+color:#2563EB;
 text-decoration:none;
 border-radius:8px;
 font-weight:bold;
@@ -73,7 +94,20 @@ transition:.3s;
 }
 
 .btn:hover{
-background:#dbeafe;
+background:#DBEAFE;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:16px;
+border:1px solid #E2E8F0;
+box-shadow:0 10px 30px rgba(15,23,42,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-3px);
 }
 
 .grid{
@@ -82,29 +116,23 @@ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
 gap:20px;
 }
 
-.card{
-background:white;
-padding:25px;
-border-radius:12px;
-box-shadow:0 2px 10px rgba(0,0,0,.08);
-}
-
 .metric{
 text-align:center;
 padding:25px;
-background:#eff6ff;
+background:#EFF6FF;
 border-radius:12px;
 }
 
 .metric h3{
 font-size:2rem;
+color:#2563EB;
 }
 
 .skills span{
 display:inline-block;
+background:#DBEAFE;
 padding:10px;
 margin:6px;
-background:#dbeafe;
 border-radius:6px;
 font-size:.9rem;
 }
@@ -113,38 +141,81 @@ hr{
 margin:25px 0;
 border:none;
 height:1px;
-background:#e2e8f0;
+background:#E2E8F0;
 }
 
 footer{
-background:#0f172a;
+background:#0F172A;
 color:white;
 text-align:center;
-padding:25px;
+padding:35px;
 }
 
 a{
-color:#2563eb;
+color:#2563EB;
+}
+
+ul{
+margin-left:20px;
+}
+
+@media(max-width:768px){
+
+h1{
+font-size:2rem;
+}
+
+h2{
+font-size:1.6rem;
+}
+
+.hero-subtitle{
+font-size:1rem;
+}
+
+.btn{
+display:block;
+width:100%;
+margin:10px 0;
+}
+
+nav a{
+display:inline-block;
+margin:5px 10px;
+}
+
+.container{
+padding:25px 15px;
+}
+
 }
 
 </style>
-
 </head>
 
 <body>
 
+<nav>
+
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#experience">Experience</a>
+<a href="#education">Education</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
 <header>
 
-<h1>Ana Hemani</h1>
+<h1>Ana Hemani, MPH, CPhT</h1>
 
 <p class="hero-subtitle">
-Healthcare Data Analyst | Business Intelligence | SQL • Power BI • Python
+Healthcare Data Analyst | SQL • Power BI • Python • Business Intelligence
 </p>
 
 <p class="hero-subtitle">
-MPH-trained analytics professional with experience transforming healthcare,
-operational, and workforce data into actionable business insights through
-dashboard development, KPI reporting, business analysis, and process improvement.
+MPH-trained analytics professional with experience transforming healthcare, operational, and workforce data into actionable insights through dashboard development, KPI reporting, business analysis, process improvement, and stakeholder collaboration.
 </p>
 
 <a class="btn" href="mailto:ana0262@gmail.com">
@@ -165,25 +236,20 @@ LinkedIn Profile
 
 <div class="container">
 
-<section>
+<section id="about">
 
 <h2>Why Recruiters Contact Me</h2>
 
 <div class="card">
 
 <p>
-I combine healthcare operations expertise with technical analytics capabilities.
-My background spans pharmacy operations, utilization management, business analysis,
-SQL reporting, Power BI dashboard development, stakeholder engagement,
-workforce analytics, and process improvement.
+I combine healthcare operations expertise with technical analytics capabilities. My background spans healthcare analytics, pharmacy operations, utilization management, business analysis, SQL reporting, Power BI dashboard development, stakeholder engagement, workforce analytics, and process improvement.
 </p>
 
 <br>
 
 <p>
-I am actively pursuing opportunities as a Data Analyst, Business Analyst,
-Business Intelligence Analyst, Healthcare Analyst, Reporting Analyst,
-or Operations Analyst.
+I am actively pursuing opportunities as a Healthcare Data Analyst, Business Intelligence Analyst, Reporting Analyst, Operations Analyst, Data Analyst, or Business Analyst.
 </p>
 
 </div>
@@ -192,7 +258,7 @@ or Operations Analyst.
 
 <section>
 
-<h2>Highlights</h2>
+<h2>Key Highlights</h2>
 
 <div class="grid">
 
@@ -220,7 +286,7 @@ or Operations Analyst.
 
 </section>
 
-<section>
+<section id="skills">
 
 <h2>Technical Skills</h2>
 
@@ -230,73 +296,65 @@ or Operations Analyst.
 <span>Power BI</span>
 <span>Python</span>
 <span>Excel</span>
-<span>Data Visualization</span>
 <span>Dashboard Development</span>
+<span>Data Visualization</span>
 <span>Data Modeling</span>
 <span>KPI Reporting</span>
 <span>Operational Reporting</span>
 <span>Business Analysis</span>
 <span>Requirements Gathering</span>
+<span>Data Quality</span>
 <span>Stakeholder Management</span>
 <span>Root Cause Analysis</span>
 <span>Healthcare Analytics</span>
-<span>Workforce Analytics</span>
-<span>Utilization Management</span>
-<span>Prior Authorization</span>
 <span>PBM Operations</span>
+<span>Prior Authorization</span>
+<span>Utilization Management</span>
+<span>Workforce Analytics</span>
 
 </div>
 
 </section>
 
-<section>
+<section id="projects">
 
 <h2>Featured Analytics Projects</h2>
 
 <div class="card">
 
-<h3>Pharmacy Operations Dashboard</h3>
+<h3>Real-Time Pharmacy Benefits Precheck Prototype</h3>
+
+<p><strong>Tools:</strong> AI-Assisted Development, Workflow Analysis</p>
 
 <p>
-<strong>Tools:</strong> SQL, Power BI
-</p>
-
-<p>
-Developed Power BI reporting solutions for operational monitoring,
-workflow visibility, KPI tracking, and performance management.
+Built a pharmacy benefits precheck prototype designed to identify coverage and authorization issues earlier in the healthcare workflow.
 </p>
 
 <hr>
 
 <h3>Food Delivery Customer Retention Analysis</h3>
 
-<p>
-<strong>Tools:</strong> SQL, Python, Power BI
-</p>
+<p><strong>Tools:</strong> SQL, Python, Power BI</p>
 
 <p>
-Analyzed 25,000+ transactions using a star-schema data model to identify
-delivery trends, customer retention patterns, and market performance differences.
+Analyzed more than 25,000 transactions using a star-schema data model to identify market performance trends and customer retention drivers.
 </p>
 
 <hr>
 
-<h3>Real-Time Pharmacy Benefits Precheck Prototype</h3>
+<h3>Pharmacy Operations Dashboard</h3>
+
+<p><strong>Tools:</strong> SQL, Power BI</p>
 
 <p>
-<strong>Tools:</strong> AI-Assisted Development, Workflow Analysis
-</p>
-
-<p>
-Built a pharmacy benefits precheck prototype designed to identify coverage
-and authorization issues earlier in the healthcare workflow.
+Developed Power BI dashboards to monitor operational KPIs, workflow performance, bottlenecks, and business trends.
 </p>
 
 </div>
 
 </section>
 
-<section>
+<section id="experience">
 
 <h2>Professional Experience</h2>
 
@@ -310,9 +368,7 @@ Mar 2026 – Dec 2026
 </p>
 
 <p>
-Prioritized a 700+ item backlog, partnered with product leadership,
-validated requirements, developed reporting documentation,
-and translated stakeholder needs into product improvements.
+Prioritized a 700+ item backlog, partnered with product leadership, validated requirements, built reporting documentation, and translated stakeholder needs into product improvements.
 </p>
 
 <hr>
@@ -325,9 +381,7 @@ May 2024 – Mar 2026
 </p>
 
 <p>
-Processed 80–100 prior authorization requests weekly,
-performed SQL-based reporting and trend analysis,
-and collaborated with healthcare providers to support operational efficiency.
+Processed 80–100 prior authorization requests weekly, performed SQL-based reporting and trend analysis, reviewed operational reports, and partnered with healthcare providers to support timely authorization decisions.
 </p>
 
 <hr>
@@ -340,9 +394,7 @@ Mar 2024 – Jul 2024
 </p>
 
 <p>
-Created recurring reports and dashboards,
-analyzed staffing demand and hiring trends,
-and supported workforce forecasting initiatives.
+Created recurring reports and dashboards, analyzed staffing demand and hiring trends, and supported workforce forecasting initiatives.
 </p>
 
 <hr>
@@ -355,8 +407,7 @@ May 2023 – Nov 2023
 </p>
 
 <p>
-Partnered with client-facing teams to align physician recruiting strategy,
-stakeholder communication, and workforce reporting.
+Partnered with sales and account teams to align physician recruiting strategy, stakeholder communication, and workforce reporting.
 </p>
 
 <hr>
@@ -369,28 +420,18 @@ Jan 2022 – May 2023
 </p>
 
 <p>
-Supported healthcare recruitment operations,
-maintained KPI reporting,
-and used data to improve pipeline visibility and recruiting performance.
+Supported healthcare recruitment operations, maintained KPI reporting, tracked recruiting performance, and improved pipeline visibility.
 </p>
 
 </div>
 
 </section>
 
-<section>
+<section id="education">
 
 <h2>Education, Certifications & Technical Training</h2>
 
 <div class="card">
-
-<p>
-<strong>Master of Public Health (MPH)</strong><br>
-Texas Tech University Health Sciences Center<br>
-2021 – 2022
-</p>
-
-<br>
 
 <p>
 <strong>Software Engineering Certificate</strong><br>
@@ -398,17 +439,25 @@ Coding Temple<br>
 Issued September 2026
 </p>
 
-<br>
+<hr>
+
+<p>
+<strong>Master of Public Health (MPH)</strong><br>
+Texas Tech University Health Sciences Center<br>
+2021 – 2022
+</p>
+
+<hr>
 
 <p>
 <strong>Certifications & Training</strong>
 </p>
 
-<ul style="margin-left:20px;margin-top:10px;">
+<ul>
 
 <li>
-CPhT – Pharmacy Technician Certification Board (PTCB)<br>
-Issued June 2017 • Renewal Due June 2027
+Advanced Excel Training<br>
+Issued May 2026
 </li>
 
 <li>
@@ -422,8 +471,8 @@ Issued February 2025
 </li>
 
 <li>
-Advanced Excel Training<br>
-Issued May 2026
+CPhT – Pharmacy Technician Certification Board (PTCB)<br>
+Issued June 2017 • Renewal Due June 2027
 </li>
 
 </ul>
@@ -433,6 +482,26 @@ Issued May 2026
 </section>
 
 <section>
+
+<div class="card" style="text-align:center;">
+
+<h2>Open to Opportunities</h2>
+
+<p>
+Actively seeking Healthcare Data Analyst, Business Intelligence Analyst, Reporting Analyst, Operations Analyst, Data Analyst, and Business Analyst opportunities.
+</p>
+
+<br>
+
+<a class="btn" href="mailto:ana0262@gmail.com">
+Let's Connect
+</a>
+
+</div>
+
+</section>
+
+<section id="contact">
 
 <h2>Connect</h2>
 
@@ -471,8 +540,16 @@ linkedin.com/in/anaazizhemani
 
 <footer>
 
+<h3 style="color:white;">
+Ana Hemani
+</h3>
+
 <p>
-© 2026 Ana Hemani | Healthcare Data Analyst
+Healthcare Data Analyst | SQL • Power BI • Python
+</p>
+
+<p>
+Hybrid in Dallas-Fort Worth, Texas or Remote
 </p>
 
 </footer>
